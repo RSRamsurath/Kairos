@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pymongo
+bcrypt
+ollama
+pyttsx3
+speechrecognition
+pyaudio
+pytesseract
+pillow
+pdfplumber
+pymupdf
+python-multipart
+bson
